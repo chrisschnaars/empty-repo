@@ -23,4 +23,6 @@ The copy says they can't reconnect this repo to the project afterwards. Keeps th
 
 <br />
 
+<Recipe slug="recipe-title" title="Recipe Title" />
+
 <Recipe  />
