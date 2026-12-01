@@ -21,6 +21,10 @@ The copy says they can't reconnect this repo to the project afterwards. Keeps th
 
 The copy says they can't reconnect this repo to the project afterwards. Keeps the connection. Returns to setupDisconnect ConnectionRemoves the authorizationConfirmation by typing the owner name. Blocked with a toast when the project doesn't own the connectionReinstall or restore accessLink in the alertGitLab only, when the connection is inactiveRead the docsLink in the header and in the sync-failure alert  and this is somtehing else that I want to hand.e. Am I the only one who is seeing this? d&#x20;
 
+<Embed title="" typeOfEmbed="pdf" url="" />
+
+<br />
+
 <br />
 
 <Recipe slug="recipe-title" title="Recipe Title" />
